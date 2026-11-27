@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — The Alvarez Family Budget, November 2026</title>
+<meta name="description" content="A working household budget site: monthly planner, envelope tracker, spending charts, savings goals, ledger and saving tips for one family of four.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f6a'/%3E%3Ctext x='16' y='23' font-size='20' font-family='sans-serif' font-weight='bold' fill='%23ffffff' text-anchor='middle'%3E$%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/"><span class="brand-mark">$</span> HomeLedger</a>
+    <nav id="nav" aria-label="Sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/budget">Budget planner</a>
+      <a href="#/envelopes">Envelopes</a>
+      <a href="#/spending">Spending</a>
+      <a href="#/goals">Savings goals</a>
+      <a href="#/transactions">Ledger</a>
+      <a href="#/tips">Save more</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="page" aria-live="polite"></main>
+<footer class="wrap footer">
+  <p>HomeLedger is a demo household budget for the fictional Alvarez family — Maya, Daniel, Sofia and Leo — for November 2026.
+  Every figure is a realistic example, and every control on the site works: edit the budget, move money between envelopes,
+  add to a savings goal, or log a purchase. Your edits are kept in this browser only.</p>
+  <p><button class="mini-btn" id="reset-data">Reset the family’s figures</button></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
